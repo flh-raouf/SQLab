@@ -1,3 +1,5 @@
+
+
 # SQLab
 
 SQLab is an open-source SQL practice platform for students learning relational databases. It provides a local, interactive workspace where learners can write SQL, inspect a realistic schema, run queries, and submit answers for automatic validation.
@@ -46,7 +48,7 @@ The project is useful for:
 ### Requirements
 
 - [Bun](https://bun.sh) 1.2 or newer
-- [Docker](https://www.docker.com/) for MySQL
+- [Docker](https://www.docker.com/) with Compose for MySQL
 - Node.js 20 or newer, if your environment does not already provide it
 
 ### 1. Start the database
